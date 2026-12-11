@@ -1,5 +1,5 @@
-# Basic Java 21 configuration
-image: gitpod/workspace-java-21
+# Basic Java 25 configuration
+image: gitpod/workspace-java-25
 
 # VS Code Java extensions
 vscode:
